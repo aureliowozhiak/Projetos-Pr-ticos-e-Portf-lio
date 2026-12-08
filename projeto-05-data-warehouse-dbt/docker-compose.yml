@@ -1,0 +1,17 @@
+services:
+  dbt:
+    build: .
+    container_name: projeto05-dbt
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      DUCKDB_PATH: /app/data/warehouse.duckdb
+    command: >
+      sh -c "python ingest/load_raw.py &&
+             cd dbt_project &&
+             dbt deps &&
+             dbt seed --profiles-dir . &&
+             dbt run --profiles-dir . &&
+             dbt test --profiles-dir . &&
+             dbt docs generate --profiles-dir ."
