@@ -2,6 +2,8 @@
 
 Ingestão de dados públicos de países (fonte primária estável [mledoze/countries](https://github.com/mledoze/countries), com fallback REST Countries + sample offline), limpeza/persistência em PostgreSQL e exposição via **FastAPI** com paginação, filtros, Swagger e healthcheck.
 
+> Este projeto faz parte do portfólio do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 Mostrar o padrão “API pública → warehouse operacional → API de consumo” com contratos claros, logs e Docker Compose reproduzível.
