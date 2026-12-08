@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw ecommerce tables loaded by ingest/load_raw.py
+    schema: raw
+    tables:
+      - name: customers
+        columns:
+          - name: customer_id
+            tests: [not_null, unique]
+      - name: products
+        columns:
+          - name: product_id
+            tests: [not_null, unique]
+      - name: orders
+        columns:
+          - name: order_id
+            tests: [not_null, unique]
+      - name: order_items
+        columns:
+          - name: order_item_id
+            tests: [not_null, unique]

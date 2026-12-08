@@ -1,0 +1,4 @@
+# Host-side unit tests (no Spark/Java required)
+pytest==8.3.4
+pytest-cov==6.0.0
+python-dotenv==1.0.1

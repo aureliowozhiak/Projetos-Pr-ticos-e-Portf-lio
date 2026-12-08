@@ -1,0 +1,29 @@
+name: portfolio_ecommerce_dw
+version: 1.0.0
+config-version: 2
+profile: portfolio_ecommerce_dw
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+analysis-paths: ["analyses"]
+
+target-path: target
+clean-targets: [target, dbt_packages]
+
+models:
+  portfolio_ecommerce_dw:
+    staging:
+      +schema: staging
+      +materialized: view
+    intermediate:
+      +schema: intermediate
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+
+seeds:
+  portfolio_ecommerce_dw:
+    +schema: seeds

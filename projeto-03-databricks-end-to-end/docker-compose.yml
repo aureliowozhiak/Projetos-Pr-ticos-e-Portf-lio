@@ -1,0 +1,13 @@
+services:
+  lakehouse:
+    build: .
+    container_name: projeto03-lakehouse
+    working_dir: /app
+    volumes:
+      - ./:/app
+    environment:
+      LANDING_PATH: /app/data/landing
+      DELTA_ROOT: /app/data/delta
+      PYTHONPATH: /app
+      LOG_LEVEL: INFO
+    command: ["python3", "run_pipeline.py"]
