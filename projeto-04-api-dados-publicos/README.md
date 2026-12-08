@@ -1,6 +1,6 @@
 # Projeto 04 — API de Dados Públicos
 
-Ingestão de dados da API pública **REST Countries** (sem autenticação), limpeza/persistência em PostgreSQL e exposição via **FastAPI** com paginação, filtros, Swagger e healthcheck.
+Ingestão de dados públicos de países (fonte primária estável [mledoze/countries](https://github.com/mledoze/countries), com fallback REST Countries + sample offline), limpeza/persistência em PostgreSQL e exposição via **FastAPI** com paginação, filtros, Swagger e healthcheck.
 
 ## Objetivo
 
