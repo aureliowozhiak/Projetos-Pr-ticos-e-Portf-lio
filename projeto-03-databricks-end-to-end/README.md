@@ -2,6 +2,8 @@
 
 Pipeline medallion **Bronze → Silver → Gold** com PySpark e Delta Lake. Execução local via Docker (JDK 17) — caminho recomendado no Windows — e notas para Databricks Community Edition.
 
+> Este projeto faz parte do portfólio do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 - Landing zone com CSV de pedidos ecommerce

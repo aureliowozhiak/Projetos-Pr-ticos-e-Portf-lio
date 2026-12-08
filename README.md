@@ -2,6 +2,8 @@
 
 Repositório com **5 projetos end-to-end** de Engenharia de Dados, focados em pipelines reproduzíveis, modelagem, qualidade, orquestração e analytics — todos executáveis localmente **sem serviços pagos**.
 
+> Este portfólio faz parte do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 Demonstrar, de forma prática e auditável, competências de Data Engineering exigidas em processos seletivos: ETL, orquestração, lakehouse, APIs de dados e dbt.

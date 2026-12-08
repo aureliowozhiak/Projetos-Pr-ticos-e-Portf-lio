@@ -2,6 +2,8 @@
 
 Warehouse analítico local com **dbt Core + DuckDB**: ingestão raw → staging → intermediate → marts, com testes, relacionamentos e métricas de receita.
 
+> Este projeto faz parte do portfólio do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 Demonstrar modelagem dimensional/analytics engineering com dbt: camadas, materializações, testes de qualidade e documentação gerada — 100% free/local.

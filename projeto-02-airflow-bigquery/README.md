@@ -2,6 +2,8 @@
 
 Orquestração de um pipeline de ingestão COVID-19 (JHU CSSE) com Apache Airflow. O **modo padrão é local** (DuckDB como warehouse), permitindo execução completa sem GCP pago. BigQuery permanece como sink opcional.
 
+> Este projeto faz parte do portfólio do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 Mostrar orquestração production-like: DAG com retries, timeout, failure callback, logs, separação ingest→transform→load, e abstração de warehouse (DuckDB ↔ BigQuery).

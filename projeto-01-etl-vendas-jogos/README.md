@@ -2,6 +2,8 @@
 
 Pipeline ETL end-to-end que ingere dados públicos de vendas de videogames, aplica qualidade/transformação e carrega um modelo dimensional (estrela) em PostgreSQL.
 
+> Este projeto faz parte do portfólio do curso [Data Engineer Help](https://dataengineer.help/).
+
 ## Objetivo
 
 Demonstrar práticas de engenharia de dados em um fluxo clássico **Extract → Validate → Transform → Load**:
